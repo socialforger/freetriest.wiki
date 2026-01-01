@@ -44,6 +44,8 @@ Ogni fase è autonoma, finanziabile e operativa, ma prepara la successiva.
 # FASE 1 — Avvio e Alleggerimento  
 ### Porto lineare, distretto minimo, città che respira, provincia connessa, regione preparata
 
+![alt](url)
+
 ---
 
 ## 3.1 Area portuale extradoganale (Fase 1)
