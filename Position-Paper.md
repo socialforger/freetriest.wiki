@@ -11,7 +11,7 @@ Free Triest immagina Trieste come **la porta d’ingresso più efficiente d’Eu
 - porto verticale  
 - tunnel marittimi  
 - ferrovia dedicata  
-- distretto extradoganale  
+- distretto produttivo extradoganale  
 - città storica valorizzata  
 - provincia policentrica  
 - regione euro‑adriatica  
@@ -36,7 +36,7 @@ La missione di Free Triest è:
 # 3. Le 4 Fasi Evolutive del Sistema Free Triest
 
 Le quattro fasi sono sincronizzate su tutte le scale:  
-**porto → area extradoganale → zona esterna → periurbano → città storica → provincia → regione**.
+**area portuale extradoganale → area di prossimità esterna → area periurbana → area della città storica → area provinciale → area regionale**.
 
 Ogni fase è autonoma, finanziabile e operativa, ma prepara la successiva.
 
@@ -60,7 +60,7 @@ Ogni fase è autonoma, finanziabile e operativa, ma prepara la successiva.
 
 ---
 
-## 3.2 Zona esterna all’area extradoganale (Fase 1)
+## 3.2 Zona di prossimità all’area portuale extradoganale (Fase 1)
 
 - Riqualificazione degli spazi limitrofi.  
 - Servizi logistici leggeri.  
