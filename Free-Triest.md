@@ -35,8 +35,7 @@ La missione di Free Triest è:
 
 # 3. Le 4 Fasi Evolutive del Sistema Free Triest
 
-Le quattro fasi sono sincronizzate su tutte le scale:  
-**area portuale extradoganale → area di prossimità esterna → area periurbana → area della città storica → area provinciale → area regionale**.
+Le quattro fasi sono sincronizzate su tutte le scale: **area portuale extradoganale → area di prossimità esterna → area periurbana → area della città storica → area provinciale → area regionale**.
 
 Ogni fase è autonoma, finanziabile e operativa, ma prepara la successiva.
 
